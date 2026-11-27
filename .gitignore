@@ -1,0 +1,7 @@
+# Obsidian creates a personal settings folder in every vault.
+# Each person's layout is different, so it must never be shared via Git.
+.obsidian/
+.trash/
+
+# macOS folder metadata
+.DS_Store
